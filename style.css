@@ -1,0 +1,182 @@
+/* Configuracoes gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    padding: 30px;
+}
+
+/* Container principal */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Titulo */
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Formulario e times */
+.conteudo {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Caixas principais */
+.formulario, .times {
+    background-color: lightskyblue;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+/* Titulos das caixas */
+.formulario h2, .times h2 {
+    margin-bottom: 20px;
+}
+
+/* Campos do formulario */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input, select {
+    padding: 8px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+/* Previa do logo */
+.preview img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: none;
+    margin-bottom: 10px;
+}
+
+/* Botoes */
+.botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: white;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #eeeeee;
+}
+
+/* Filtro */
+.filtro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filtro select {
+    width: auto;
+    margin-bottom: 0;
+}
+
+/* Lista de times */
+.lista-times {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* Card de cada time */
+.card-time {
+    border: 1px solid #999;
+    padding: 13px;
+}
+
+/* Cabecalho do card */
+.cabecalho-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.sigla, .logo-time {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.card-time h3 {
+    font-size: 16px;
+}
+
+.card-time p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Botao apagar */
+.botao-apagar {
+    margin-top: 5px;
+}
+
+/* Rodape */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Responsividade */
+@media (max-width: 800px) {
+    .conteudo {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: auto;
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+    }
+
+    .lista-times {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-pagina {
+        font-size: 24px;
+    }
+}

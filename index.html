@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Times</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1 class="titulo-pagina">Trabalho Desenvolvimento Web</h1>
+
+        <div class="conteudo">
+
+            <!-- Formulario -->
+            <section class="formulario">
+
+                <h2>Cadastro de Time</h2>
+
+                <form id="formTime">
+
+                    <label for="nome">Nome do Time:</label>
+                    <input type="text" id="nome" required>
+
+                    <label for="localizacao">Localização:</label>
+                    <input type="text" id="localizacao" required>
+
+                    <label for="ano">Ano de Fundação:</label>
+                    <input type="number" id="ano" required>
+
+                    <label for="superbowls">Quantidade de Super Bowls:</label>
+                    <input type="number" id="superbowls" min="0" required>
+
+                    <label for="conferencia">Conferência:</label>
+                    <select id="conferencia" required>
+                        <option value="">Selecione</option>
+                        <option value="NFC West">NFC West</option>
+                        <option value="NFC North">NFC North</option>
+                        <option value="NFC East">NFC East</option>
+                        <option value="NFC South">NFC South</option>
+                        <option value="AFC West">AFC West</option>
+                        <option value="AFC North">AFC North</option>
+                        <option value="AFC East">AFC East</option>
+                        <option value="AFC South">AFC South</option>
+                    </select>
+
+                    <label for="logo">Logo:</label>
+                    <input type="file" id="logo" accept="image/*">
+
+                    <div class="preview">
+                        <img id="previewLogo" src="" alt="Prévia do logo">
+                    </div>
+
+                    <div class="botoes">
+                        <button type="submit">Salvar</button>
+                        <button type="reset">Limpar</button>
+                    </div>
+
+                </form>
+
+                <p id="mensagem"></p>
+
+            </section>
+
+            <!-- Times cadastrados -->
+            <section class="times">
+
+                <h2>Times Cadastrados</h2>
+
+                <div class="filtro">
+                    <label for="filtroConferencia">Filtrar por conferência:</label>
+
+                    <select id="filtroConferencia">
+                        <option value="Todas">Todas</option>
+                        <option value="NFC">NFC</option>
+                        <option value="AFC">AFC</option>
+                    </select>
+                </div>
+
+                <div id="listaTimes" class="lista-times"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>by Stefania Gonçalves</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
